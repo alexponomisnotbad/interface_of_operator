@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+}
+
+.blink-red {
+  animation: blink-red 0.7s infinite;
+}
+
+@keyframes blink-red {
+  0%, 49% {
+    background-color: #ef4444;
+    color: white;
+  }
+  50%, 100% {
+    background-color: #991b1b;
+    color: white;
+  }
+}
+
+.status-ok {
+  @apply bg-green-500 text-white;
+}
+
+.status-not-ok {
+  @apply bg-red-600 text-white;
+}
